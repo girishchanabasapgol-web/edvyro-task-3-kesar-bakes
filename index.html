@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore Kesar Bakes menu, build your order and send an enquiry.">
+<title>Interactive Menu & Cart | Kesar Bakes</title><link rel="stylesheet" href="styles.css">
+<script src="menu-data.js" defer></script><script src="cart.js" defer></script><script src="app.js" defer></script></head>
+<body><header class="site-header"><a class="brand" href="#top">Kesar <span>Bakes</span></a><nav aria-label="Main navigation"><a href="#menu-section">Menu</a><a href="#order">Your order</a><a href="#enquiry">Enquire</a></nav></header>
+<main id="top"><section class="hero"><div><p class="eyebrow">Freshly baked, thoughtfully made</p><h1>A little joy in <em>every bite.</em></h1><p>Small-batch cakes, cookies and bakes made with care. Pick your favourites and build an order before you message us.</p><a class="cta" href="#menu-section">Explore the menu</a></div><div class="hero-art" aria-hidden="true">🍰</div></section>
+<section id="menu-section" class="section"><div class="section-heading"><div><p class="eyebrow">Made fresh for you</p><h2>Our menu</h2></div><p>Choose a category, then add your favourites.</p></div>
+<div class="filters" role="group" aria-label="Filter menu by category"></div><p id="menu-status" class="status" role="status"></p><ul id="menu" class="menu-grid"></ul></section>
+<section id="order" class="section order-section"><div class="section-heading"><div><p class="eyebrow">Your picks</p><h2>Your order</h2></div><p>Adjust quantities and see your total update.</p></div>
+<aside class="cart" aria-labelledby="cart-title"><ul id="cart-lines" class="cart-lines"></ul><p id="cart-empty">Your cart is empty. Add something delicious!</p><div class="offer"><label for="code">Offer code</label><input id="code" autocomplete="off" placeholder="Try FIRSTBITE"><small>Use FIRSTBITE for 10% off.</small></div>
+<dl class="totals"><dt>Subtotal</dt><dd id="subtotal">₹0</dd><dt>Discount</dt><dd id="discount">₹0</dd><dt class="pay-label">To pay</dt><dd id="payable" class="pay-value">₹0</dd></dl><p id="delivery-note" class="delivery-note"></p><p id="cart-live" class="visually-hidden" aria-live="polite"></p></aside></section>
+<section id="enquiry" class="section enquiry-section"><div class="section-heading"><div><p class="eyebrow">Let's make it happen</p><h2>Send an enquiry</h2></div><p>We'll use these details to follow up about your order.</p></div>
+<form id="enquiry-form" novalidate><div class="form-grid">
+<div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required minlength="2"><small class="error" id="name-error"></small></div>
+<div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="+91 98765 43210"><small class="error" id="phone-error"></small></div>
+<div class="field"><label for="item">What would you like?</label><select id="item" name="item" required><option value="">Choose an item</option></select><small class="error" id="item-error"></small></div>
+<div class="field"><label for="quantity">Quantity</label><input id="quantity" name="quantity" type="number" min="1" max="20" value="1" required><small class="error" id="quantity-error"></small></div>
+<div class="field"><label for="date">Preferred date</label><input id="date" name="date" type="date" required><small class="error" id="date-error"></small></div>
+<div class="field"><label for="method">Collection method</label><select id="method" name="method" required><option value="">Choose one</option><option value="pickup">Pickup</option><option value="delivery">Delivery (within 5 km)</option></select><small class="error" id="method-error"></small></div>
+<div class="field full" id="address-field" hidden><label for="address">Delivery address</label><textarea id="address" name="address" rows="3" placeholder="House number, street, area and landmark"></textarea><small class="error" id="address-error"></small></div></div>
+<button class="cta submit" type="submit">Prepare enquiry</button><p id="form-message" class="form-message" role="status" aria-live="polite">This demo validates your details and prepares an enquiry; it does not send or store orders.</p></form></section></main>
+<footer><a class="brand" href="#top">Kesar <span>Bakes</span></a><p>Made with care. Baked with joy.</p><small>Practice project for web development.</small></footer></body></html>
